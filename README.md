@@ -1,7 +1,3 @@
-# Molecule Webserver Project
-
-# Molecule Webserver
-
 Molecule Webserver is a full-stack web application for creating, viewing, and managing 2D molecular structures. The project allows users to work with molecule data through a web-based interface and demonstrates client-server communication, database interaction, and dynamic molecule rendering.
 
 ## Overview
